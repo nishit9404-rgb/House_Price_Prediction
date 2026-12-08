@@ -1,0 +1,58 @@
+# Indian House Price Prediction Using Machine Learning
+
+## 1. Project Information
+
+The **Indian House Price Prediction** project is a Machine Learning-based application developed to estimate the prices of residential properties in India based on different property features.
+
+The project uses Python, Pandas, NumPy, Matplotlib, Seaborn, and Scikit-learn for data analysis, visualization, model training, and prediction. Two Machine Learning algorithms, Linear Regression and Random Forest Regression, are implemented and evaluated.
+
+The dataset contains 1,200 property records from six Indian cities: Ahmedabad, Bengaluru, Mumbai, Pune, Surat, and Vadodara.
+
+The application allows users to enter property details such as city, area, number of bedrooms, bathrooms, property age, floor number, parking spaces, and furnishing status to get an estimated house price.
+
+The project also includes a Streamlit web application that provides an interactive interface for users to make predictions.
+
+### Technologies Used
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Streamlit
+- Joblib
+- Jupyter Notebook
+
+## 2. Problem Statement
+
+In India, property prices vary depending on several factors, including location, property size, number of bedrooms, bathrooms, property age, floor number, parking facilities, and furnishing status.
+
+Estimating the correct price of a property can be difficult for buyers, sellers, and other people interested in the real estate market.
+
+The objective of this project is to develop a Machine Learning model that analyzes property-related information and predicts an estimated house price based on the given features.
+
+The system aims to simplify the house price estimation process by using historical property data and providing an interactive prediction platform through a Streamlit web application.
+
+## 3. Project Objectives
+
+1. To analyze residential property data from selected Indian cities.
+2. To understand the relationship between property features and house prices.
+3. To perform data cleaning and exploratory data analysis.
+4. To implement Linear Regression and Random Forest Regression algorithms.
+5. To evaluate the performance of Machine Learning models.
+6. To develop an interactive Streamlit application for house price prediction.
+7. To provide estimated property prices based on user inputs.
+
+## 4. Conclusion
+
+The Indian House Price Prediction project demonstrates how Machine Learning can be used to estimate residential property prices based on different property features.
+
+In this project, data analysis and visualization techniques were used to understand the dataset. Linear Regression and Random Forest Regression algorithms were implemented and evaluated to identify their prediction performance.
+
+The trained Random Forest model was saved and integrated into a Streamlit web application. Users can enter property details and receive an estimated house price through the application.
+
+Overall, this project provides practical experience in data preprocessing, exploratory data analysis, Machine Learning model development, model evaluation, and web application deployment.
+
+In the future, the project can be improved by using larger and verified real estate datasets, adding more Indian cities, including additional property features, and improving model accuracy.
+
+**Note:** The predicted prices are educational estimates based on the dataset used in this project. They should not be considered verified market valuations or actual property prices.

@@ -1,0 +1,13 @@
+House_Price_Prediction/
+│
+├── data.csv
+├── 1.ipynb
+├── app.py
+├── house_price_model.pkl
+├── requirements.txt
+└── README.md
+
+
+streamlit run app.py
+python download.py
+
